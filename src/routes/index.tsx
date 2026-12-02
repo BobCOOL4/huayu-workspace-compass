@@ -1,23 +1,21 @@
 import { createFileRoute } from "@tanstack/react-router";
-
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
+import { Dashboard } from "@/pages/dashboard";
 export const Route = createFileRoute("/")({
-  component: Index,
+  head: () => ({
+    meta: [
+      { title: "企业工作台 · Firework AI Workspace" },
+      {
+        name: "description",
+        content: "Firework AI Workspace 企业业务、知识与培训概览。所有数据均为模拟数据。",
+      },
+      { property: "og:title", content: "企业工作台 · Firework AI Workspace" },
+      {
+        property: "og:description",
+        content: "企业内部 AI 工作空间：业务动态、团队协作与培训概览。",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
+  component: Dashboard,
 });
-
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
-}

@@ -1,4 +1,5 @@
 <!-- LOVABLE:BEGIN -->
+
 > [!IMPORTANT]
 > This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
 > published git history — force pushing, or rebasing/amending/squashing commits
@@ -27,4 +28,11 @@ use the editor.
   `LOVABLE_API_KEY`. When Lovable does not provide one, users can bring their
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
+
 <!-- LOVABLE:END -->
+
+## Workspace architecture
+
+- Keep the shared workspace shell in `src/layout`, route-independent screens in `src/pages`, reusable business UI in `src/components/workspace`, fixtures in `src/mock-data`, and contracts in `src/types` so page routes stay small.
+- Keep prototype state in React and use local fixtures only; demo role selection must never imply authentication or authorization.
+- Define all visual tokens and workspace styling in `src/styles.css` and use design-system buttons for interactive commands so presentation remains consistent.

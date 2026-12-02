@@ -10,33 +10,154 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ApprovalsRouteImport } from './routes/approvals'
+import { Route as CoursesRouteImport } from './routes/courses'
+import { Route as DocumentsRouteImport } from './routes/documents'
+import { Route as InquiriesRouteImport } from './routes/inquiries'
+import { Route as InquiryHistoryRouteImport } from './routes/inquiry-history'
+import { Route as KnowledgeRouteImport } from './routes/knowledge'
+import { Route as LearningHistoryRouteImport } from './routes/learning-history'
+import { Route as ProductsRouteImport } from './routes/products'
+import { Route as SettingsRouteImport } from './routes/settings'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApprovalsRoute = ApprovalsRouteImport.update({
+  id: '/approvals',
+  path: '/approvals',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CoursesRoute = CoursesRouteImport.update({
+  id: '/courses',
+  path: '/courses',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DocumentsRoute = DocumentsRouteImport.update({
+  id: '/documents',
+  path: '/documents',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const InquiriesRoute = InquiriesRouteImport.update({
+  id: '/inquiries',
+  path: '/inquiries',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const InquiryHistoryRoute = InquiryHistoryRouteImport.update({
+  id: '/inquiry-history',
+  path: '/inquiry-history',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KnowledgeRoute = KnowledgeRouteImport.update({
+  id: '/knowledge',
+  path: '/knowledge',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LearningHistoryRoute = LearningHistoryRouteImport.update({
+  id: '/learning-history',
+  path: '/learning-history',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProductsRoute = ProductsRouteImport.update({
+  id: '/products',
+  path: '/products',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SettingsRoute = SettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/approvals': typeof ApprovalsRoute
+  '/courses': typeof CoursesRoute
+  '/documents': typeof DocumentsRoute
+  '/inquiries': typeof InquiriesRoute
+  '/inquiry-history': typeof InquiryHistoryRoute
+  '/knowledge': typeof KnowledgeRoute
+  '/learning-history': typeof LearningHistoryRoute
+  '/products': typeof ProductsRoute
+  '/settings': typeof SettingsRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/approvals': typeof ApprovalsRoute
+  '/courses': typeof CoursesRoute
+  '/documents': typeof DocumentsRoute
+  '/inquiries': typeof InquiriesRoute
+  '/inquiry-history': typeof InquiryHistoryRoute
+  '/knowledge': typeof KnowledgeRoute
+  '/learning-history': typeof LearningHistoryRoute
+  '/products': typeof ProductsRoute
+  '/settings': typeof SettingsRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/approvals': typeof ApprovalsRoute
+  '/courses': typeof CoursesRoute
+  '/documents': typeof DocumentsRoute
+  '/inquiries': typeof InquiriesRoute
+  '/inquiry-history': typeof InquiryHistoryRoute
+  '/knowledge': typeof KnowledgeRoute
+  '/learning-history': typeof LearningHistoryRoute
+  '/products': typeof ProductsRoute
+  '/settings': typeof SettingsRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/approvals'
+    | '/courses'
+    | '/documents'
+    | '/inquiries'
+    | '/inquiry-history'
+    | '/knowledge'
+    | '/learning-history'
+    | '/products'
+    | '/settings'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/approvals'
+    | '/courses'
+    | '/documents'
+    | '/inquiries'
+    | '/inquiry-history'
+    | '/knowledge'
+    | '/learning-history'
+    | '/products'
+    | '/settings'
+  id:
+    | '__root__'
+    | '/'
+    | '/approvals'
+    | '/courses'
+    | '/documents'
+    | '/inquiries'
+    | '/inquiry-history'
+    | '/knowledge'
+    | '/learning-history'
+    | '/products'
+    | '/settings'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ApprovalsRoute: typeof ApprovalsRoute
+  CoursesRoute: typeof CoursesRoute
+  DocumentsRoute: typeof DocumentsRoute
+  InquiriesRoute: typeof InquiriesRoute
+  InquiryHistoryRoute: typeof InquiryHistoryRoute
+  KnowledgeRoute: typeof KnowledgeRoute
+  LearningHistoryRoute: typeof LearningHistoryRoute
+  ProductsRoute: typeof ProductsRoute
+  SettingsRoute: typeof SettingsRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +169,83 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/approvals': {
+      id: '/approvals'
+      path: '/approvals'
+      fullPath: '/approvals'
+      preLoaderRoute: typeof ApprovalsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/courses': {
+      id: '/courses'
+      path: '/courses'
+      fullPath: '/courses'
+      preLoaderRoute: typeof CoursesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/documents': {
+      id: '/documents'
+      path: '/documents'
+      fullPath: '/documents'
+      preLoaderRoute: typeof DocumentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/inquiries': {
+      id: '/inquiries'
+      path: '/inquiries'
+      fullPath: '/inquiries'
+      preLoaderRoute: typeof InquiriesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/inquiry-history': {
+      id: '/inquiry-history'
+      path: '/inquiry-history'
+      fullPath: '/inquiry-history'
+      preLoaderRoute: typeof InquiryHistoryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/knowledge': {
+      id: '/knowledge'
+      path: '/knowledge'
+      fullPath: '/knowledge'
+      preLoaderRoute: typeof KnowledgeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/learning-history': {
+      id: '/learning-history'
+      path: '/learning-history'
+      fullPath: '/learning-history'
+      preLoaderRoute: typeof LearningHistoryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/products': {
+      id: '/products'
+      path: '/products'
+      fullPath: '/products'
+      preLoaderRoute: typeof ProductsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/settings': {
+      id: '/settings'
+      path: '/settings'
+      fullPath: '/settings'
+      preLoaderRoute: typeof SettingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ApprovalsRoute: ApprovalsRoute,
+  CoursesRoute: CoursesRoute,
+  DocumentsRoute: DocumentsRoute,
+  InquiriesRoute: InquiriesRoute,
+  InquiryHistoryRoute: InquiryHistoryRoute,
+  KnowledgeRoute: KnowledgeRoute,
+  LearningHistoryRoute: LearningHistoryRoute,
+  ProductsRoute: ProductsRoute,
+  SettingsRoute: SettingsRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
