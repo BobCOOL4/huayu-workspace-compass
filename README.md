@@ -1,22 +1,145 @@
 # Huayu Workspace Compass
 
-Implement exactly the screenshot and nothing else
+**华宇工作台 · 统一工作空间与导航系统**
 
-This project was built with [Lovable](https://lovable.dev).
+一个面向日常工作场景的 Web 工作空间项目，旨在通过清晰的信息架构、统一的界面布局和模块化页面组织，为用户提供直观、高效、易于使用的工作入口。
 
-**Live app**: https://huayu-workspace-compass.lovable.app
+\<p align="center">   \<a href="[https://huayu-workspace-compass.lovable.app](https://huayu-workspace-compass.lovable.app)">在线体验\</a>   ·   \<a href="[https://github.com/BobCOOL4/huayu-workspace-compass](https://github.com/BobCOOL4/huayu-workspace-compass)">GitHub 仓库\</a> \</p>
 
-## Build with Lovable
+---
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/9acd3a99-9371-4afc-84b2-6138e48c3441).
+## 项目简介
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+Huayu Workspace Compass 是一个以工作空间为核心的 Web 界面项目。
 
-## Development
+项目围绕工作台、导航结构和页面内容组织展开，通过统一的视觉规范与交互布局，将不同功能入口整合到一致的使用环境中。
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+项目注重以下几个方面：
+
+- **清晰的信息架构：** 通过合理的导航层级组织不同功能入口，降低用户的查找成本。
+- **统一的视觉体验：** 建立一致的页面布局、组件样式和交互规范。
+- **模块化设计：** 采用可复用的界面组件，便于后续功能扩展和维护。
+- **易于使用：** 减少复杂操作，让用户能够快速理解页面结构和功能入口。
+- **持续扩展：** 为后续业务模块和工作流程的接入预留空间。
+
+## 产品设计目标
+
+项目以实际使用体验为出发点，围绕三个方向展开设计：
+
+| 设计方向 | 设计目标            |
+| ---- | --------------- |
+| 信息组织 | 让工作内容和功能入口更加清晰  |
+| 交互体验 | 降低操作复杂度，提高使用效率  |
+| 系统扩展 | 通过模块化设计支持后续功能迭代 |
+
+## 核心设计内容
+
+### 1. 工作空间
+
+提供统一的工作空间入口，将核心页面和功能模块集中组织，形成一致的操作环境。
+
+### 2. 导航体系
+
+采用层级化导航结构，按照功能类别组织页面，帮助用户快速定位目标功能。
+
+### 3. 页面布局
+
+统一页面标题、内容区域、操作入口和信息展示方式，保持不同页面之间的视觉一致性。
+
+### 4. 组件复用
+
+通过统一的组件规范组织界面元素，减少重复开发，提升后续迭代效率。
+
+### 5. 多语言界面规划
+
+为国际化展示预留语言切换和文本适配空间，支持后续扩展多语言体验。
+
+## 在线体验
+
+**Live Demo：**
+
+[https://huayu-workspace-compass.lovable.app](https://huayu-workspace-compass.lovable.app)
+
+建议使用桌面端浏览器访问，以获得完整的工作空间布局体验。
+
+## 技术与项目结构
+
+项目采用 Web 前端开发模式，使用模块化方式组织页面和交互组件。
+
+本地运行环境：
+
+- Node.js
+- npm
+
+具体依赖及版本以项目中的 `package.json` 和锁定文件为准。
+
+## 本地运行
+
+### 环境要求
+
+建议提前安装：
+
+- Node.js（建议使用当前项目依赖兼容的 LTS 版本）
+- npm
+
+### 1. 克隆项目
+
+```bash
+git clone https://github.com/BobCOOL4/huayu-workspace-compass.git
+```
+
+### 2. 进入项目目录
+
+```bash
+cd huayu-workspace-compass
+```
+
+### 3. 安装项目依赖
+
+```bash
+npm install
+```
+
+### 4. 启动本地开发环境
+
+```bash
+npm run dev
+```
+
+启动成功后，根据终端输出的本地访问地址打开浏览器。
+
+## 项目规划
+
+项目采用持续迭代的方式进行完善，后续可围绕以下方向扩展：
+
+| 迭代方向 | 规划内容                |
+| ---- | ------------------- |
+| 工作空间 | 丰富工作台信息展示与管理能力      |
+| 功能模块 | 根据实际需求增加独立业务页面      |
+| 交互体验 | 完善页面操作、状态反馈及交互细节    |
+| 多语言  | 完善中英文界面及国际化适配       |
+| 数据能力 | 根据业务需求接入数据服务与持久化能力  |
+| 权限体系 | 根据实际应用场景扩展用户身份和访问权限 |
+
+以上为后续规划，不代表相关功能已经全部实现。
+
+## 项目状态
+
+项目目前以 Web 前端界面和工作空间交互体验为核心，持续完善页面结构与功能。
+
+具体功能以在线演示版本及当前代码仓库为准。
+
+## 版权与使用说明
+
+本项目用于产品设计、Web 应用开发及工作空间交互体验探索。
+
+如需将本项目用于商业部署、二次分发或其他用途，请以仓库实际发布的许可证及相关授权说明为准。
+
+---
+
+**Huayu Workspace Compass**
+
+让工作空间更清晰，让工作流程更高效。
 
 ```sh
 git clone <this-repository-url>
