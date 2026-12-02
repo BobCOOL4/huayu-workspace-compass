@@ -1204,7 +1204,7 @@
   .nav-item > svg:last-child:not(:first-child),
   .nav-children,
   .edition,
-  .sidebar-tools > button:last-child {
+  .sidebar-tools > button:nth-child(2) {
     display: none;
   }
   .workspace-sidebar nav {
