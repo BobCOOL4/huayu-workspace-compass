@@ -10,6 +10,7 @@ import {
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 
+import { QuotationProvider } from "@/components/quotation/provider";
 import { WorkspaceLayout } from "@/layout/workspace-layout";
 import { Button } from "@/components/ui/button";
 
@@ -120,9 +121,11 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <WorkspaceLayout><Outlet /></WorkspaceLayout> breaks all child routes. */}
-      <WorkspaceLayout>
-        <Outlet />
-      </WorkspaceLayout>
+      <QuotationProvider>
+        <WorkspaceLayout>
+          <Outlet />
+        </WorkspaceLayout>
+      </QuotationProvider>
     </QueryClientProvider>
   );
 }

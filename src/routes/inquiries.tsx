@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { ModulePage } from "@/pages/module-page";
+import { InquiriesPage } from "@/pages/inquiries";
 export const Route = createFileRoute("/inquiries")({
   head: () => ({
     meta: [
@@ -14,5 +14,5 @@ export const Route = createFileRoute("/inquiries")({
   component: Page,
 });
 function Page() {
-  return <ModulePage path="/inquiries" />;
+  return <InquiriesPage />;
 }

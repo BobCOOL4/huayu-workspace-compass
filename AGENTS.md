@@ -36,3 +36,7 @@ use the editor.
 - Keep the shared workspace shell in `src/layout`, route-independent screens in `src/pages`, reusable business UI in `src/components/workspace`, fixtures in `src/mock-data`, and contracts in `src/types` so page routes stay small.
 - Keep prototype state in React and use local fixtures only; demo role selection must never imply authentication or authorization.
 - Define all visual tokens and workspace styling in `src/styles.css` and use design-system buttons for interactive commands so presentation remains consistent.
+
+- Keep quotation calculations and parameter extraction in separate pure modules; integer-cent arithmetic and immutable quote/version snapshots make pricing deterministic and auditable.
+- Access quotation operations through the asynchronous `QuotationService` contract; the isolated in-memory adapter and root-scoped React provider preserve cross-route demo state and can later be replaced by an HTTP adapter without changing page logic.
+- Treat price validity as a half-open UTC interval; choose the latest effective start, then highest version sequence, while retaining immutable prior versions so scheduled and historical prices stay traceable.
