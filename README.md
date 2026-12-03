@@ -1,6 +1,6 @@
-# Huayu Workspace Compass
+# Huayu Workspace Compass 
 
-**华宇工作台 · 统一工作空间与导航系统**
+**华宇工作台 · 统一工作空间与导航系统**   (https://huayu-workspace-compass.lovable.app)
 
 一个面向日常工作场景的 Web 工作空间项目，旨在通过清晰的信息架构、统一的界面布局和模块化页面组织，为用户提供直观、高效、易于使用的工作入口。
 
